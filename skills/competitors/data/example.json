@@ -1,0 +1,15 @@
+{
+  "product": "example",
+  "country": "us",
+  "date": null,
+  "our_app": {"name": "Your app", "track_id": 0, "rating": null, "rating_count": null, "rank_by_term": {}},
+  "shared_terms": ["replace with a shared search term"],
+  "top_five": [
+    {"name": "Rival 1", "track_id": 0},
+    {"name": "Rival 2", "track_id": 0},
+    {"name": "Rival 3", "track_id": 0},
+    {"name": "Rival 4", "track_id": 0},
+    {"name": "Rival 5", "track_id": 0}
+  ],
+  "whitespace_moves_shipped_by_quarter": {}
+}
