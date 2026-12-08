@@ -5,7 +5,7 @@ Skills for Claude Code and other agents that load `SKILL.md` folders. They cover
 Each folder in `skills/` stands on its own. Copy the ones you want into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
 
 ```sh
-git clone https://github.com/OWNER/agent-skills
+git clone https://github.com/n8peace/agent-skills
 cp -R agent-skills/skills/scope ~/.claude/skills/
 ```
 
